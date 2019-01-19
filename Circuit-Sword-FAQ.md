@@ -37,7 +37,15 @@ network={
 7. Run the command `sudo service cs-hud start`
 
 ## How do I enable the 640x480 LCD?
-1. Solder a bridge between the solder pads labelled below
+
+<details>
+<summary>1. Solder a bridge between the solder pads labelled below
+</summary>
+<br />
+[[images/CS/FAQ_640LCD.jpg]]
+<br />
+</details>
+
 2. Insert your Circuit Sword SD card into a PC then open the file `config.txt` using "Notepad++". Add and remove `#` as follows
 ```
 # Enable 320x240 custom display mode
@@ -64,7 +72,13 @@ hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
 6. Run the command `sudo service cs-hud start`
 
 ## How do I add more status LEDs?
-Use the solder pads labelled below (circuit diagram provided)
+<details>
+<summary>Use the solder pads labelled below (circuit diagram provided)
+</summary>
+<br />
+[[images/CS/FAQ_LEDs.jpg]]
+<br />
+</details>
 
 ## How do I reprogram the microcontroller?
 1. Enable SSH and check that the Circuit Sword is connected to Wi-Fi then log in to the Raspberry Pi Compute Module 3 Lite using SSH
