@@ -9,7 +9,7 @@ Turn the power switch "OFF" then press the "mode" button
 
 ## How do I connect to Wi-Fi without typing out a password?
 Insert your Circuit Sword SD card into a PC then create a file called `wpa_supplicant.conf` using “Notepad++” that contains the text below (insert your own country, ssid and psk)
-```
+```shell
 country=US
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
@@ -47,7 +47,7 @@ network={
 </details>
 
 2. Insert your Circuit Sword SD card into a PC then open the file `config.txt` using "Notepad++". Add and remove `#` as follows
-```
+```shell
 # Enable 320x240 custom display mode
 #framebuffer_width=320
 #framebuffer_height=240
