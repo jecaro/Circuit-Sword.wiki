@@ -88,7 +88,7 @@ hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
 
 ## How do I collect the log files?
 1. Plug a USB keyboard into the Circuit Sword
-2. Press `F4`
+2. Press the `F4` key
 3. Run the command `sudo cp /var/log/messages /boot/messages.txt`
 4. Run the command `sudo cp /var/log/syslog /boot/syslog.txt`
 5. Power off the Circuit Sword
