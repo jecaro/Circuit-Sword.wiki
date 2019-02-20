@@ -86,5 +86,13 @@ hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
 3. Run the command `sudo ./flash-arduino.sh`
 4. Run the command `sudo reboot`
 
+## How do I collect the log file?
+1. Plug a USB keyboard into the Circuit Sword
+2. Press `F4`
+3. Run the command `sudo cp /var/log/messages /boot/messages.txt`
+4. Run the command `sudo cp /var/log/syslog /boot/syslog.txt`
+5. Power off the Circuit Sword
+6. Insert the SD card into a PC and collect the `messages.txt` and `syslog.txt` log files
+
 ## Can’t find the answer you’re looking for?
 Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kitesitemshop.com
