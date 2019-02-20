@@ -86,7 +86,7 @@ hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
 3. Run the command `sudo ./flash-arduino.sh`
 4. Run the command `sudo reboot`
 
-## How do I collect the log file?
+## How do I collect the log files?
 1. Plug a USB keyboard into the Circuit Sword
 2. Press `F4`
 3. Run the command `sudo cp /var/log/messages /boot/messages.txt`
