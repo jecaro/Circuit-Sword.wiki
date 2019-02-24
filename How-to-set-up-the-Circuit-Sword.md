@@ -157,7 +157,7 @@ _Click_ ⯈ _to expand_
 <br />
 
 <details>
-<summary>18. Stick the fan to the Raspberry Pi Compute Module 3 Lite using double-sided foam tape. Solder the fan wires to the '+' and '-' solder pads next to the fan connector
+<summary>18. Stick the fan to the Raspberry Pi Compute Module 3 Lite using double-sided foam tape. Solder the fan wires to the '+' and '-' solder pads next to the fan connector then cover the back side contacts with Kapton tape.
 </summary>
 <br />
 [[images/CS/18.jpg]]
