@@ -95,4 +95,4 @@ hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
 6. Insert the SD card into a PC and collect the `messages.txt` and `syslog.txt` log files
 
 ## Can’t find the answer you’re looking for?
-Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kitesitemshop.com
+Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kiteretro.com
