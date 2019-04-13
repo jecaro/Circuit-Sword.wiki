@@ -36,6 +36,15 @@ network={
 6. Press `X` then press `ENTER`
 7. Run the command `sudo service cs-hud start`
 
+## How do I enable the digital volume rocker switch
+1. Solder a 'navigation switch' ([example](https://www.aliexpress.com/item/10pcs-lever-and-Push-switch-momentary-operation-by-lever-and-center-push-using-a-single-knob/32795557524.html)) to the main board (under where the battery connector is)
+2. Enable SSH and check that the Circuit Sword is connected to Wi-Fi then log in to the Raspberry Pi Compute Module 3 Lite using SSH
+3. Run the command `sudo service cs-hud stop` then run the command `python Circuit-Sword/cs-configure.py`
+4. Press `9` then press `ENTER`
+5. Press `ENTER` again then check that the command output reads `Digital rocker enabled:  1`
+6. Press `X` then press `ENTER`
+7. Run the command `sudo service cs-hud start`
+
 ## How do I enable the 640x480 LCD?
 
 <details>
