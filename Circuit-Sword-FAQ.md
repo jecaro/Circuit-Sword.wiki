@@ -22,6 +22,7 @@ network={
 ```
 
 ## How do I hide the battery icon?
+_Note that this will hide the icon until the battery reaches 20%, when it will then be shown_
 1. Enable SSH and check that the Circuit Sword is connected to Wi-Fi then log in to the Raspberry Pi Compute Module 3 Lite using SSH
 2. Open the file `/lib/systemd/system/cs-hud.service` by running the command `sudo nano /lib/systemd/system/cs-hud.service` then change
 
