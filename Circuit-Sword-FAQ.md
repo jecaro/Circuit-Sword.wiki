@@ -55,15 +55,18 @@ to
 
 ## How do I enable the 640x480 LCD?
 
+1. If you have the 'NEW' 640x480 LCD (the one that does not require an FPC adapter to fit) and the Circuit Sword hardware version is less than `3.1D` you will need to perform an [update to the microcontroller](#how-do-i-reprogram-the-microcontroller). If it is version `3.1D` or above, no update is required.
+
+_Note that if you are using the 'OLD' 640x480 LCD you should NOT update the microcontroller. If you accidentally do that, you must go back to software version [v1.3.2](https://github.com/kiteretro/Circuit-Sword/releases/tag/v1.3.2) and follow the [update microcontroller](#how-do-i-reprogram-the-microcontroller) steps._
 <details>
-<summary>1. Solder a bridge between the solder pads labelled below
+<summary>2. Solder a bridge between the solder pads labelled below
 </summary>
 <br />
 [[images/CS/FAQ_640LCD.jpg]]
 <br />
 </details>
 
-2. Insert your Circuit Sword SD card into a PC then open the file `config.txt` using "Notepad++". Add and remove `#` as follows
+3. Insert your Circuit Sword SD card into a PC then open the file `config.txt` using "Notepad++". Add and remove `#` as follows
 ```shell
 # Enable 320x240 custom display mode
 #framebuffer_width=320
@@ -72,12 +75,12 @@ to
 #dpi_output_format=24597
 #hdmi_timings=320 1 20 30 38 240 1 4 3 10 0 0 0 60 0 9600000 1
 
-# Enable 640x480 custom display mode
+# Enable NEW 640x480 custom display mode (LCD without adapter required)
 framebuffer_width=640
 framebuffer_height=480
-display_rotate=3
-dpi_output_format=287269
-hdmi_timings=480 1 5 5 14 640 1 3 3 3 0 0 0 60 0 32000000 1
+display_rotate=2
+dpi_output_format=516117
+hdmi_timings=640 1 32 48 88 480 1 13 3 32 0 0 0 60 0 32000000 1
 ```
 
 ## How do I enable joysticks?
