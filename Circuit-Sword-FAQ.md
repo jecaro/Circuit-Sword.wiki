@@ -55,7 +55,7 @@ to
 
 ## How do I enable the 640x480 LCD?
 
-1. If you have the 'NEW' 640x480 LCD (the one that does not require an FPC adapter to fit) and the Circuit Sword hardware version is less than `3.1D` you will need to perform a [software update](#how-do-i-install-circuit-sword-software-updates) and then [update to the microcontroller](#how-do-i-reprogram-the-microcontroller). If it is version `3.1D` or above, no update is required.
+1. If you have the 'NEW' 640x480 LCD (the one that does not require an FPC adapter to fit) and the Circuit Sword hardware version is less than `1.3D` you will need to perform a [software update](#how-do-i-install-circuit-sword-software-updates) and then [update to the microcontroller](#how-do-i-reprogram-the-microcontroller). If it is version `1.3D` or above, no update is required.
 
 _Note that if you are using the 'OLD' 640x480 LCD you should NOT update the microcontroller. If you accidentally do that, you must go back to software version [v1.3.2](https://github.com/kiteretro/Circuit-Sword/releases/tag/v1.3.2) and follow the [update microcontroller](#how-do-i-reprogram-the-microcontroller) steps._
 <details>
