@@ -46,7 +46,7 @@ _Click_ ⯈ _to expand_
 <br />
 
 <details>
-<summary>6. Unplug the USB C cable and battery, then plug in the Add-on board and power switch board (NOTE: INSERT THE FPC CABLE BLUE-SIDE UP). Check that the power switch is "OFF"
+<summary>6. Unplug the USB C cable and battery, then plug in the Add-on board and power switch board (NOTE: INSERT THE FPC CABLE BLUE TABS FACING UP, IGNORE THE BLUE TEXT). Check that the power switch is "OFF"
 </summary>
 <br />
 [[images/CS/6.jpg]]
