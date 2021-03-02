@@ -59,7 +59,7 @@ to
 
 _Note that if you are using the 'OLD' 640x480 LCD you should NOT update the microcontroller. If you accidentally do that, you must go back to software version [v1.3.2](https://github.com/kiteretro/Circuit-Sword/releases/tag/v1.3.2) and follow the [update microcontroller](#how-do-i-reprogram-the-microcontroller) steps._
 <details>
-<summary>2. Solder a bridge between the solder pads labelled below
+<summary>2. Solder a bridge between the solder pads labelled below (optional, this increases the backlight brightness)
 </summary>
 <br />
 [[images/CS/FAQ_640LCD.jpg]]
